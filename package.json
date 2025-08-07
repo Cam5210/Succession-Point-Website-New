@@ -1,0 +1,17 @@
+{
+  "name": "michele-website",
+  "version": "1.0.0",
+  "description": "Michele's real estate website",
+  "main": "index.html",
+  "scripts": {
+    "dev": "npx serve .",
+    "build": "echo 'Static site - no build required'",
+    "start": "npx serve ."
+  },
+  "keywords": ["real-estate", "website", "static"],
+  "author": "Michele",
+  "license": "MIT",
+  "devDependencies": {
+    "serve": "^14.2.0"
+  }
+} 
