@@ -19,5 +19,4 @@ node_modules/
 # Logs
 *.log
 
-# Ignore the bizpage-1.0.0 directory (duplicate)
-bizpage-1.0.0/ 
+# (removed) Do not ignore bizpage-1.0.0 so HTML files are tracked
