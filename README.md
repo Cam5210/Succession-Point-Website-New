@@ -24,4 +24,4 @@ The site will automatically deploy when you push to your GitHub repository if yo
 - `index.html` - Main homepage
 - `assets/` - CSS, JavaScript, and image files
 - `*.html` - Additional pages (blog, services, etc.)
-- `vercel.json` - Vercel deployment configuration 
+- `vercel.json` - Vercel deployment configuration # Succession-Point-Website
